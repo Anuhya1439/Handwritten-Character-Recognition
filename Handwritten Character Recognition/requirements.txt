@@ -1,0 +1,6 @@
+tensorflow>=2.8
+flask
+numpy
+pillow
+scikit-learn
+matplotlib
